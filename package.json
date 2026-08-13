@@ -1,0 +1,12 @@
+﻿{
+  "name": "hamamm-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот для Hamamm FM",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
